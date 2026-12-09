@@ -2,7 +2,9 @@
 
 You can run the app locally (excluding the cognito login) by using the following commands:
 
-Install dependencies with `pnpm install` (the pinned pnpm version can be enabled with Corepack), then:
+Install [mise](https://mise.jdx.dev) if you don't have it yet, then run `mise install` in the repository root.
+This installs the pinned Node.js and pnpm versions defined in `.mise.toml` (no nvm/Corepack needed).
+Then install dependencies with `pnpm install`:
 
 ```shell
 podman-compose up -d
