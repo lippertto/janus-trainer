@@ -312,3 +312,6 @@ generated/*
 
 # Spec Kit: per-checkout pointer to the active feature directory, not shared state
 .specify/feature.json
+
+# Local pnpm store
+.pnpm-store/
