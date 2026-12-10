@@ -12,3 +12,6 @@ pnpm-lock.yaml
 
 # Rewritten by `next dev` on every start
 tsconfig.json
+
+# Local pnpm store
+.pnpm-store/
